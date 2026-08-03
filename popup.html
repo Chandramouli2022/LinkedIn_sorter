@@ -4,87 +4,73 @@
 <head>
 
     <style>
-
-        body{
-            width:240px;
-            font-family:Arial;
-            padding:10px;
+        body {
+            width: 240px;
+            font-family: Arial;
+            padding: 10px;
         }
 
-        button{
-            width:100%;
-            padding:8px;
-            margin-top:10px;
+        button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 10px;
         }
 
-        textarea{
-            width:100%;
+        textarea {
+            width: 100%;
         }
-
     </style>
 
 </head>
 
 <body>
 
-<h3>LinkedIn Job Manager</h3>
+    <h3>LinkedIn Job Manager</h3>
 
-<label>
-    <input
-        type="checkbox"
-        id="priority"
-        checked>
+    <label>
+        <input type="checkbox" id="priority" checked>
 
-    Sort by Priority
-</label>
+        Sort by Priority
+    </label>
 
-<br><br>
+    <br><br>
 
-<label style="color:#0ab1ff;font-weight:bold">
+    <label style="color:#0ab1ff;font-weight:bold">
 
-    <input
-        type="checkbox"
-        id="excludeCompanies"
-        checked>
+        <input type="checkbox" id="excludeCompanies" checked>
 
-    Exclude Companies
+        Exclude Companies
 
-</label>
+    </label>
 
-<br>
+    <br>
 
-<textarea
-    id="exclude"
-    rows="4"
-    placeholder="Amazon, Google, Microsoft">Accenture</textarea>
+    <textarea id="exclude" rows="4" placeholder="Accenture"></textarea>
 
-<br><br>
+    <br><br>
 
-<label style="color:#ff6200;font-weight:bold">
+    <label style="color:#ff6200;font-weight:bold">
 
-    <input
-        type="checkbox"
-        id="excludeSkills"
-        checked>
+        <input type="checkbox" id="excludeSkills" checked>
 
-    Highlight Skills
+        Exclude Skills
 
-</label>
+    </label>
 
-<br>
+    <br>
 
-<textarea
+    <textarea
     id="exclude_skills"
     rows="5"
     placeholder="Java, Spring, SAP">Intern, Java, Spring, Boot, Spring Boot, Kotlin, C#, .NET, ASP.NET Core, PHP, Laravel, WordPress, Ruby on Rails, Golang, Rust, Flutter, Dart, Swift, SAP, Salesforce, ServiceNow, Pega, Informatica, Hadoop, Spark, Scala, COBOL, ABAP, Embedded C, Verilog, VHDL, FPGA, Marketing, Sales</textarea>
 
 <br><br>
 
-<button id="apply_btn_linkedin_filter">
-    Apply
-</button>
+    <button id="apply_btn_linkedin_filter">
+        Apply
+    </button>
 
-<script src="popup.js"></script>
+    <script src="popup.js"></script>
 
 </body>
 
